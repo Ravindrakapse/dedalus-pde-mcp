@@ -12,6 +12,9 @@ from mcp import Client
 
 from dedalus_pde_mcp.app import create_server
 from dedalus_pde_mcp.config import TOOLSETS, ServerConfig
+from dedalus_pde_mcp.dedalus_env import d3
+
+d3()  # initialise Dedalus and MPI once, in the main thread, before any test runs
 
 
 @pytest.fixture

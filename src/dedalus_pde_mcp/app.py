@@ -200,6 +200,11 @@ def create_server(config: ServerConfig | None = None) -> MCPServer:
 
     config = config or ServerConfig.from_sources()
     config.workspace.mkdir(parents=True, exist_ok=True)
+    # Import Dedalus (and so initialise MPI) here, in the main thread, not lazily in a worker thread
+    # during the first tool call: MPI expects to be initialised by the thread that owns the process.
+    from .dedalus_env import d3
+
+    d3()
     state = ServerState(config)
     server = MCPServer(
         "dedalus-pde",

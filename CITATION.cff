@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it using these metadata, and cite the Dedalus framework
+  (Burns et al. 2020, Phys. Rev. Research 2, 023068) as listed under references.
+title: "dedalus-pde-mcp: an MCP server for the Dedalus spectral PDE framework"
+abstract: >-
+  dedalus-pde-mcp exposes the Dedalus spectral PDE framework through the Model Context Protocol as
+  step-by-step tools: domains and spectral bases, fields, tau boundary conditions, initial value,
+  boundary value and eigenvalue problems, background MPI runs, spectral resolution checks and plots.
+type: software
+authors:
+  - given-names: Ravindra
+    family-names: Kapse
+version: 0.1.0
+date-released: "2026-12-11"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/Ravindrakapse/dedalus-pde-mcp"
+keywords:
+  - model context protocol
+  - spectral methods
+  - partial differential equations
+  - Dedalus
+  - eigenvalue problems
+references:
+  - type: article
+    title: "Dedalus: A flexible framework for numerical simulations with spectral methods"
+    authors:
+      - family-names: Burns
+        given-names: Keaton J.
+      - family-names: Vasil
+        given-names: Geoffrey M.
+      - family-names: Oishi
+        given-names: Jeffrey S.
+      - family-names: Lecoanet
+        given-names: Daniel
+      - family-names: Brown
+        given-names: Benjamin P.
+    journal: Physical Review Research
+    volume: 2
+    issue: 2
+    start: "023068"
+    year: 2020
+    doi: 10.1103/PhysRevResearch.2.023068

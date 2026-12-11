@@ -1,0 +1,28 @@
+site_name: dedalus-pde-mcp
+site_description: MCP server for the Dedalus spectral PDE framework
+repo_url: https://github.com/Ravindrakapse/dedalus-pde-mcp
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle: { icon: material/brightness-7, name: Dark mode }
+    - scheme: slate
+      toggle: { icon: material/brightness-4, name: Light mode }
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Concepts: concepts.md
+  - Tutorials: tutorials.md
+  - Tool reference: tools.md
+  - Security model: security.md
+markdown_extensions:
+  - admonition
+  - tables
+  - pymdownx.superfences
+  - toc:
+      permalink: true

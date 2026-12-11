@@ -1,0 +1,73 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ravindrakapse/dedalus-pde-mcp",
+  "title": "Dedalus spectral PDE solver",
+  "description": "Build, solve and analyse PDEs with the Dedalus spectral framework, step by step.",
+  "repository": {
+    "url": "https://github.com/Ravindrakapse/dedalus-pde-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/Ravindrakapse/dedalus-pde-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/ravindrakapse/dedalus-pde-mcp:0.1.0",
+      "transport": { "type": "stdio" },
+      "runtimeHint": "docker",
+      "runtimeArguments": [
+        { "type": "positional", "value": "run" },
+        { "type": "positional", "value": "--rm" },
+        { "type": "positional", "value": "-i" },
+        { "type": "named", "name": "--network", "value": "none" },
+        {
+          "type": "named",
+          "name": "-v",
+          "description": "Host directory for plots, scripts and outputs, mounted at /workspace",
+          "value": "{workspace}:/workspace",
+          "variables": {
+            "workspace": {
+              "description": "Absolute path of a host directory for the workspace",
+              "isRequired": true,
+              "format": "filepath"
+            }
+          }
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "DEDALUS_MCP_TOOLSETS",
+          "description": "Comma-separated toolsets: core, solve, analysis, outputs, runs (default: all of these)",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "DEDALUS_MCP_MAX_PROCS",
+          "description": "Maximum MPI processes per background run (default 8)",
+          "isRequired": false,
+          "format": "number"
+        }
+      ]
+    },
+    {
+      "registryType": "pypi",
+      "identifier": "dedalus-pde-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "DEDALUS_MCP_WORKSPACE",
+          "description": "Directory for plots, scripts, HDF5 output and background runs",
+          "isRequired": false,
+          "format": "filepath"
+        },
+        {
+          "name": "DEDALUS_MCP_TOOLSETS",
+          "description": "Comma-separated toolsets: core, solve, analysis, outputs, runs (default: all of these)",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dedalus": {
+      "command": "ssh",
+      "args": ["-T", "user@compute-node", "/path/to/conda/env/bin/dedalus-pde-mcp", "--workspace", "/scratch/user/dedalus"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Ravindrakapse/dedalus-pde-mcp/security/advisories/new
+    about: Report vulnerabilities privately, not in public issues.
+  - name: Dedalus questions
+    url: https://github.com/DedalusProject/dedalus
+    about: Questions about Dedalus itself belong to the Dedalus Project.

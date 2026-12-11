@@ -1,0 +1,19 @@
+# Conda environment for running and developing dedalus-pde-mcp.
+#   micromamba create -n dedalus-mcp -f environment.yml && micromamba activate dedalus-mcp
+#   pip install --no-deps -e .
+name: dedalus-mcp
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11,<3.15
+  - dedalus>=3.0.5,<3.1
+  - mpich
+  - mpi4py
+  - h5py
+  - numpy
+  - matplotlib-base
+  - pip
+  - pip:
+      - "mcp>=2.3,<3"
+      - "pydantic>=2.7"
+      - "uvicorn>=0.30"

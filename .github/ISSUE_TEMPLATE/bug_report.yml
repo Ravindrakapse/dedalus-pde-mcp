@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The tool calls (or a minimal script) that reproduce the problem, and the error returned.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: dedalus-pde-mcp version
+      placeholder: "dedalus-pde-mcp --version"
+    validations:
+      required: true
+  - type: input
+    id: dedalus
+    attributes:
+      label: Dedalus version, OS and how the server runs (pip/conda, Docker, transport)
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Server stderr with --log-level INFO, or the run log for background runs.
+      render: text

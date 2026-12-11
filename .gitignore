@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+site/
+
+# Runtime data (plots, scripts, HDF5 output, background runs)
+workspace/
+
+# Local development environment (machine specific, never published)
+env/
+.mamba/
+.home/
+.cache/
+.tmp/
+local/
+.mcp.json
+prompt.md
+.benchmarks/
+examples/output/

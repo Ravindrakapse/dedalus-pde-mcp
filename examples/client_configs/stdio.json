@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dedalus": {
+      "command": "dedalus-pde-mcp",
+      "args": ["--workspace", "/absolute/path/to/workspace"],
+      "env": {
+        "DEDALUS_MCP_TOOLSETS": "core,solve,analysis,outputs,runs",
+        "DEDALUS_MCP_MAX_PROCS": "4"
+      }
+    }
+  }
+}

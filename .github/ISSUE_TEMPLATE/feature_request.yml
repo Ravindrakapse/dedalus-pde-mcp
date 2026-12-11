@@ -1,0 +1,16 @@
+name: Feature request
+description: A new tool, template, geometry or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What would you like to solve or study, and what is missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Tool names, arguments or a sketch of the Dedalus code it would generate.

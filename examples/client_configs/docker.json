@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dedalus": {
+      "command": "docker",
+      "args": [
+        "run", "--rm", "-i", "--network", "none",
+        "-v", "/absolute/path/to/workspace:/workspace",
+        "ghcr.io/ravindrakapse/dedalus-pde-mcp:0.1.0"
+      ]
+    }
+  }
+}

@@ -55,10 +55,7 @@ jobs:
       - name: Install package and test tools
         run: |
           pip install --no-deps -e .
-          pip install pytest pytest-cov "pyright>=1.1.400" jsonschema pyyaml
-      - name: Type check
-        if: matrix.python == '3.12' && runner.os == 'Linux'
-        run: pyright
+          pip install pytest pytest-cov jsonschema pyyaml
       - name: Tests
         run: pytest -v --durations=15 -m "not mpi" --cov --cov-report=term --cov-report=xml
       - name: MPI background-run tests (separate process)
@@ -75,6 +72,23 @@ jobs:
         with:
           name: coverage
           path: coverage.xml
+
+  typecheck:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: mamba-org/setup-micromamba@v3
+        with:
+          environment-file: environment.yml
+          environment-name: typecheck
+          create-args: python=3.12
+          cache-environment: true
+          init-shell: bash
+      - run: pip install --no-deps -e . && pip install "pyright>=1.1.400"
+      - run: pyright
 
   build:
     runs-on: ubuntu-latest

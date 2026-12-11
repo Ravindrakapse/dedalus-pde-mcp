@@ -22,6 +22,8 @@ nav:
   - Security model: security.md
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - tables
   - pymdownx.superfences
   - toc:

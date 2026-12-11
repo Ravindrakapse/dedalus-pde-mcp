@@ -61,7 +61,9 @@ jobs:
         run: pyright
       - name: Tests (with MPI runs)
         if: runner.os == 'Linux'
-        run: pytest -v --durations=15 --cov --cov-report=term --cov-report=xml
+        # own session: keeps the test process out of the step shell's process group, which on hosted
+        # runners intermittently receives a SIGTERM while MPI background runs are cancelled
+        run: setsid --wait pytest -v --durations=15 --cov --cov-report=term --cov-report=xml
       - name: Tests (without MPI runs)
         if: runner.os != 'Linux'
         run: pytest -v -m "not mpi"

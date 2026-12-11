@@ -72,6 +72,7 @@ path = "src/dedalus_pde_mcp/__init__.py"
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "docs", "README.md", "LICENSE", "CHANGELOG.md", "CITATION.cff", "environment.yml"]
+exclude = ["docs/brag.mp4", "docs/images/*.gif"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/dedalus_pde_mcp"]

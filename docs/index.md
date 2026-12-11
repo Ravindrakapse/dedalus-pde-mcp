@@ -1,11 +1,19 @@
 # dedalus-pde-mcp
 
+![dedalus-pde-mcp](images/banner-light.svg#only-light){ width="760" }
+![dedalus-pde-mcp](images/banner-dark.svg#only-dark){ width="760" }
+
 **Solve partial differential equations with spectral methods from any MCP client.**
 An [MCP](https://modelcontextprotocol.io) server for the [Dedalus](https://dedalus-project.org) framework: build,
 solve, check and plot, one validated step at a time.
 
 <figure markdown="span">
-  ![Buoyancy field of 2D Rayleigh-Benard convection at Ra = 2e6](images/rayleigh_benard.png){ width="900" }
+  <video src="brag.mp4" poster="images/brag-poster.jpg" controls muted playsinline width="900"></video>
+  <figcaption>19-second launch video. Music: Sascha Ende, ende.app (CC BY 4.0).</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![Rayleigh-Benard convection evolving at Ra = 2e6](images/convection.gif){ width="900" }
   <figcaption>2D Rayleigh-Bénard convection at Ra = 2e6, set up and run entirely through the server's tools.</figcaption>
 </figure>
 

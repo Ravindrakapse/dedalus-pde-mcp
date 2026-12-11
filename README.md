@@ -1,9 +1,9 @@
-<h1 align="center">dedalus-pde-mcp</h1>
-
 <p align="center">
-  <strong>Solve partial differential equations with spectral methods from any MCP client.</strong><br>
-  An MCP server for the <a href="https://dedalus-project.org">Dedalus</a> framework: build, solve, check and plot,
-  one validated step at a time.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/banner-light.svg">
+    <img alt="dedalus-pde-mcp: solve PDEs with spectral methods from any MCP client" src="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/banner-light.svg" width="760">
+  </picture>
 </p>
 
 <!-- mcp-name: io.github.Ravindrakapse/dedalus-pde-mcp -->
@@ -19,7 +19,11 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/rayleigh_benard.png" alt="Buoyancy field of 2D Rayleigh-Benard convection" width="760">
+  <img src="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/convection.gif" alt="Rayleigh-Benard convection evolving, set up and run through the server's tools" width="760">
+</p>
+<p align="center">
+  <em>Rayleigh–Bénard convection at Ra = 2×10⁶, built and run through the tools.</em>
+  &nbsp;·&nbsp; <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/blob/main/docs/brag.mp4">▶ watch the 19s launch video</a>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/shallow_water.png" alt="Vorticity of an unstable jet in a shallow-water model on the sphere" width="375">
@@ -313,3 +317,6 @@ Built on [Dedalus](https://github.com/DedalusProject/dedalus) by Keaton Burns, G
 Daniel Lecoanet, Benjamin Brown and contributors, and on the
 [Model Context Protocol](https://modelcontextprotocol.io) Python SDK. The templates follow the official Dedalus
 examples.
+
+Launch-video music: "Happy Beats / Business Moves, Vol. 10" by Sascha Ende, [ende.app](https://ende.app/en),
+licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

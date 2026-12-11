@@ -56,11 +56,12 @@ jobs:
         run: |
           pip install --no-deps -e .
           pip install pytest pytest-cov jsonschema pyyaml
-      - name: Tests
-        run: pytest -v --durations=15 -m "not mpi" --cov --cov-report=term --cov-report=xml
-      - name: MPI background-run tests (separate process)
+      - name: Tests (with MPI background runs)
         if: runner.os == 'Linux'
-        run: pytest -v -m mpi
+        run: pytest -v --durations=15 --cov --cov-report=term --cov-report=xml
+      - name: Tests (without MPI background runs)
+        if: runner.os != 'Linux'
+        run: pytest -v -m "not mpi"
       - name: Tool reference is up to date
         if: matrix.python == '3.12' && runner.os == 'Linux'
         run: python scripts/gen_tool_docs.py --check

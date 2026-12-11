@@ -14,6 +14,11 @@ from functools import lru_cache
 
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 os.environ.setdefault("NUMEXPR_MAX_THREADS", "1")
+# MPICH's UCX transport probes RDMA devices at MPI_Init. On some cloud VMs (for example Azure hosts with
+# MANA adapters) opening the device fails and MPI_Init aborts with "Other MPI error". The server and its
+# single-node background runs only need shared memory (plus TCP as a fallback), so use those unless the
+# operator chose transports explicitly (set UCX_TLS, e.g. UCX_TLS=all for multi-node InfiniBand runs).
+os.environ.setdefault("UCX_TLS", "self,sm,tcp")
 
 
 def _redirect_stdout_handlers() -> None:

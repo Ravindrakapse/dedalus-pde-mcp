@@ -85,3 +85,11 @@ DEDALUS_MCP_HTTP_TOKEN=$(openssl rand -hex 24) \
 
 Binding to anything other than a loopback address requires `DEDALUS_MCP_HTTP_TOKEN`; clients then send
 `Authorization: Bearer <token>`. Over HTTP all clients share one session, so prefer one server per user.
+
+## MPI transports
+
+MPI starts inside the server process when it launches. MPICH's UCX transport probes RDMA devices at start-up, and
+on some cloud machines (for example Azure VMs with MANA network adapters) that probe fails and MPI aborts with
+`Other MPI error` (exit status 15). The server therefore defaults to `UCX_TLS=self,sm,tcp` (shared memory and TCP),
+which is all a single-node server and its local background runs need. Set `UCX_TLS` yourself to override it, for
+example `UCX_TLS=all` for multi-node runs over InfiniBand launched through `--run-wrapper`.

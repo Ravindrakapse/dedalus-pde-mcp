@@ -26,6 +26,8 @@ All notable changes to this project are documented here. The format follows
 - Whitelist validation of every expression, workspace path confinement, resource limits, audit log, bearer-token
   protected HTTP transport.
 - Docker image, MCP Registry metadata (`server.json`), CITATION.cff and documentation.
+- Defaults MPICH's UCX transports to `self,sm,tcp` (unless `UCX_TLS` is set), so MPI starts on cloud VMs whose RDMA
+  adapters fail UCX probing; Dedalus and MPI are initialised in the main thread when the server is created.
 - Runnable examples: Poisson against an exact solution, the critical Rayleigh number by bisection over eigenvalue
   solves, and a convection run as a background MPI job; client configurations for local, Docker, ssh and HTTP.
 

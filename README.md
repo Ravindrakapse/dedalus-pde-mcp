@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/actions/workflows/ci.yml"><img src="https://github.com/Ravindrakapse/dedalus-pde-mcp/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/v/dedalus-pde-mcp" alt="PyPI"></a>
-  <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/pyversions/dedalus-pde-mcp" alt="Python versions"></a>
+  <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/v/dedalus-pde-mcp?label=PyPI" alt="PyPI"></a>
+  <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/pyversions/dedalus-pde-mcp?label=Python" alt="Python versions"></a>
   <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/pkgs/container/dedalus-pde-mcp"><img src="https://img.shields.io/badge/docker-ghcr.io-blue" alt="Docker image"></a>
   <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License"></a>
   <a href="https://github.com/astral-sh/ruff"><img src="https://img.shields.io/badge/code%20style-ruff-261230" alt="Ruff"></a>

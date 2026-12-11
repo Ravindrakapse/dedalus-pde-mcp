@@ -59,14 +59,11 @@ jobs:
       - name: Type check
         if: matrix.python == '3.12' && runner.os == 'Linux'
         run: pyright
-      - name: Tests (with MPI runs)
+      - name: Tests
+        run: pytest -v --durations=15 -m "not mpi" --cov --cov-report=term --cov-report=xml
+      - name: MPI background-run tests (separate process)
         if: runner.os == 'Linux'
-        # own session: keeps the test process out of the step shell's process group, which on hosted
-        # runners intermittently receives a SIGTERM while MPI background runs are cancelled
-        run: setsid --wait pytest -v --durations=15 --cov --cov-report=term --cov-report=xml
-      - name: Tests (without MPI runs)
-        if: runner.os != 'Linux'
-        run: pytest -v -m "not mpi"
+        run: pytest -v -m mpi
       - name: Tool reference is up to date
         if: matrix.python == '3.12' && runner.os == 'Linux'
         run: python scripts/gen_tool_docs.py --check

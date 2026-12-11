@@ -23,7 +23,7 @@
 </p>
 <p align="center">
   <em>Rayleigh–Bénard convection at Ra = 2×10⁶, built and run through the tools.</em>
-  &nbsp;·&nbsp; <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/blob/main/docs/brag.mp4">▶ watch the 19s launch video</a>
+  &nbsp;·&nbsp; <a href="https://ravindrakapse.github.io/dedalus-pde-mcp/">▶ watch the 19s launch video</a>
 </p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ravindrakapse/dedalus-pde-mcp/main/docs/images/shallow_water.png" alt="Vorticity of an unstable jet in a shallow-water model on the sphere" width="375">

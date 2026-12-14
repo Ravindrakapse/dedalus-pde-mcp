@@ -13,6 +13,7 @@
   <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/v/dedalus-pde-mcp?label=PyPI" alt="PyPI"></a>
   <a href="https://pypi.org/project/dedalus-pde-mcp/"><img src="https://img.shields.io/pypi/pyversions/dedalus-pde-mcp?label=Python" alt="Python versions"></a>
   <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/pkgs/container/dedalus-pde-mcp"><img src="https://img.shields.io/badge/docker-ghcr.io-blue" alt="Docker image"></a>
+  <a href="https://mcprush.com/to/dedalus-spectral-pde-solver-mcp?ref=badge"><img src="https://mcprush.com/badge/dedalus-spectral-pde-solver-mcp/compact.svg" alt="Dedalus spectral PDE solver MCP on mcprush"></a>
   <a href="https://github.com/Ravindrakapse/dedalus-pde-mcp/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue" alt="License"></a>
   <a href="https://github.com/astral-sh/ruff"><img src="https://img.shields.io/badge/code%20style-ruff-261230" alt="Ruff"></a>
   <a href="https://microsoft.github.io/pyright/"><img src="https://img.shields.io/badge/types-pyright-informational" alt="Pyright"></a>
